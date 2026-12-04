@@ -12,7 +12,7 @@ namespace consoleApp
         public static string HacherMotDePasse(string motdepasse)
         {
             // Le sel est généré automatiquement et stocké dans le hachage
-            return BCryptNet.HashPassword(motdepasse, workFactor: 12);
+            return BCryptNet.HashPassword(motdepasse);
         }
 
         public static bool VerifierMotDePasse(string motdepasse, string hachage)

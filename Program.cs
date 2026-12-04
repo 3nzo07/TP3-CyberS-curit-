@@ -188,7 +188,7 @@ class Program
         Formulaires.FormulaireConnexion formulaire = Prompt.Bind<Formulaires.FormulaireConnexion>();
         Console.WriteLine(formulaire.MotDePasse);
         DonneesUtilisateur utilisateur = DonneesAcces.BDUtilisateurParSonNom(formulaire.Nom);
-        if (utilisateur != null && utilisateur.MotDePasseHash != null && DonneesSecurite.VerifierLeMotDePasse(formulaire.MotDePasse, utilisateur.MotDePasseHash))
+        if (utilisateur != null && utilisateur.MotDePasseHash != null && Hachage.VerifierMotDePasse(formulaire.MotDePasse, utilisateur.MotDePasseHash))
         {
             Console.WriteLine("Connexion réussie, bienvenue " + formulaire.Nom);
             utilisateurConnecte = formulaire.Nom;
