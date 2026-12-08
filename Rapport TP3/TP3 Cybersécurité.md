@@ -26,9 +26,17 @@
 Crack Les mot de passe sans sel - à l'aide de Crackstation
 
 
-Correctif Hachage
+#### 1.1 Hachage - Correctif
 ![Code pour BCrypt](image.png)
 
 ![Enlever MD5](image-1.png)
 
 ![App fonctionne toujours](image-2.png)
+
+
+
+## 2. Chiffrement - Exploit
+
+
+
+
