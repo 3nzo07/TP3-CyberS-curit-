@@ -61,8 +61,10 @@ namespace consoleApp
 
         private static byte[] ObtenirCle()
         {
-            string cleBase64 = Environment.GetEnvironmentVariable("NAS_AES_KEY");
-            if(string.IsNullOrEmpty(cleBase64))
+            //TODO remettre le bon code
+            //string cleBase64 = Environment.GetEnvironmentVariable("NAS_AES_KEY");
+            string cleBase64 = "nqinpYRq1BzdexvnMI4Ave9gsSD339+ZfjAupDZTl6o=";
+            if (string.IsNullOrEmpty(cleBase64))
             {
                 throw new InvalidOperationException("Variable Manquante ou non trouvé");
 
